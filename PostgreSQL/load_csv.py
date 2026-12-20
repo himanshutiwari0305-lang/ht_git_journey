@@ -68,7 +68,7 @@ MERGE INTO employee_dim as t
     VALUES (s.employee_code , s.employee_name , s.department ,s.salary , s.city , s.joining_date)""")
 
     if cur.rowcount == 0:
-        logging.warning(f"Record with employee_code {row['employee_code']} already exists in employee_dim. Skipping insertion.")
+        logging.warning(f"Record with employee_code {cur.rowcount} already exists in employee_dim. Skipping insertion.")
 
 def main():            
     with open(file_path, "r", newline='', encoding='utf-8') as file:
@@ -94,7 +94,7 @@ if __name__ == "__main__":
     try:
         main()
     except Exception:
-        logging.error(f"An error occurred: {Exception}", exc_info=True)  # Log the exception with traceback information for debugging purposes.
+        logging.exception("An error occurred in CSV processing")  # Log the exception with traceback information for debugging purposes.
         raise  # Re-raise the exception to propagate it further up the call stack, allowing for additional handling or termination of the program.
             
 
