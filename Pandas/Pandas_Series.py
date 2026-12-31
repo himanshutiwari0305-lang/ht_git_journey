@@ -1,3 +1,6 @@
+#Series is a one-dimensional labeled array capable of holding data of any type (integer, string, float, python objects, etc.). 
+# The axis labels are collectively referred to as the index. A Series is like a fixed-size dictionary in that you can get and set values by index label. 
+# It can also be seen as a single column of a DataFrame.
 import pandas as pd
 names = ["Himanshu", "Reyansh", "Shreyas"]
 #Creating Series from list

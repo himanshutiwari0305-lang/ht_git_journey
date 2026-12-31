@@ -35,5 +35,5 @@ def create_sqlalchemy_engine():
 
 
 if __name__ == "__main__":
-    engine = create_sqlalchemy_engine()
+    engine = create_sqlalchemy_engine() # engine is the main entry point for interacting with the database using SQLAlchemy. It provides a high-level interface for executing SQL queries, managing transactions, and working with database connections.
     # You can now use the 'engine' object to interact with the PostgreSQL database using SQLAlchemy.

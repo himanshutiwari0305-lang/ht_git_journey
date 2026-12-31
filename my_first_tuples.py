@@ -1,6 +1,7 @@
 #First tuple Example
 #fruits = ("apple", "banana", "cherry", "strawberry", "raspberry")
-
+# A tuple is a collection of items that are ordered and unchangeable. In Python, tuples are written with round brackets () 
+# and can contain elements of different data types. Tuples are immutable, meaning you cannot modify them after their creation.
 #(green, yellow, *red) = fruits
 
 #print(green)

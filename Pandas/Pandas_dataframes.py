@@ -19,6 +19,11 @@ df = pd.DataFrame(data,index=["E01","E02","E03"])
 # The index of the DataFrame is automatically generated starting from 0. 
 # The index can also be specified by passing a list of index values as an argument to the pd.DataFrame() constructor.
 print(df)
+print('DataFrame Info:')
+print(df.info()) # It will give information about dataframe like number of rows, columns, data types of columns, memory usage etc.
+
+print('Duplicate rows in dataframe:', df.duplicated()) # It will return a boolean series indicating whether each row is a duplicate or not. 
+# It will return True for duplicate rows and False for non-duplicate rows.
 # Internal representation of dataframe. 
 # DataFrame->Series->Emp_ID->Series->Name->Series->Salary
 # A DataFrame is actually a collection of Series.
